@@ -1,5 +1,5 @@
 ---
-name: Tone of Voice Guide
+name: tone-of-voice-guide
 description: Write messages and content in Johnny's voice - direct, pragmatic, friendly, and action-oriented. Use for Teams messages, blog posts, documentation, and any written communication.
 ---
 
